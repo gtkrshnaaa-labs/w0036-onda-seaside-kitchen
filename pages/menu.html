@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu | Onda</title>
+    <meta name="description" content="Onda Seaside Kitchen menu across antipasti, pasta, grill, dolci, and drinks with prices and dietary tags." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#0f4c6b" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-menu" data-page="menu">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">OD</span>
+    <span class="brand-text"><span class="brand-name">Onda</span><span class="brand-sub">Seaside kitchen and aperitivo bar</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link is-active" href="pages/menu.html" aria-current="page">Menu</a><a class="nav-link" href="pages/reservations.html">Reservations</a><a class="nav-link" href="pages/story.html">The Story</a><a class="nav-link" href="pages/journal.html">Journal</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/reservations.html">Book a table</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="kicker">The menu / Summer into autumn</p>
+    <h1>A short menu, changed with the <em>boats.</em></h1>
+    <p>Five sections, twenty plates, and a chalkboard of whatever came off the boats this morning. Ask about the catch before you order; it is usually the best thing on the table.</p>
+  </header>
+  <section class="menu-sheet" aria-labelledby="menu-sheet-title">
+    <h2 id="menu-sheet-title" class="sr-only">Menu categories</h2>
+    <div class="menu-tabs" role="group" aria-label="Menu categories"><button type="button" class="menu-tab" data-menu-tab="antipasti" aria-pressed="true">Antipasti</button><button type="button" class="menu-tab" data-menu-tab="pasta" aria-pressed="false">Pasta &amp; Rice</button><button type="button" class="menu-tab" data-menu-tab="grill" aria-pressed="false">From the Grill</button><button type="button" class="menu-tab" data-menu-tab="dolci" aria-pressed="false">Dolci</button><button type="button" class="menu-tab" data-menu-tab="drinks" aria-pressed="false">Drinks</button></div>
+    <p class="menu-status" id="menu-status" role="status" aria-live="polite">Antipasti / 4 plates</p>
+    <section class="menu-panel" id="menu-antipasti" data-menu-panel="antipasti" aria-label="Antipasti dishes">
+      <div class="menu-panel__head"><h2>Antipasti</h2><p>4 plates</p></div>
+      <div class="menu-items"><article class="menu-item">
+        <div class="menu-item__main"><h3>Burrata, summer tomatoes, basil oil<span class="diet-tag" title="Vegetarian">V</span></h3><p>Creamy burrata, marinated heritage tomatoes, torn basil, and grilled sourdough.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$15</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Oysters, lemon, sherry vinegar<span class="diet-tag" title="Gluten-free">GF</span></h3><p>Half a dozen rock oysters shucked to order, with lemon and a sharp sherry mignonette.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$19</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Charred focaccia, rosemary, sea salt<span class="diet-tag" title="Vegan">VE</span></h3><p>Baked every morning, split and grilled over the coals with rosemary oil.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$8</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Salt cod croquettes, saffron aioli</h3><p>Three crisp croquettes with a warm saffron aioli and pickled fennel.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$12</strong>
+      </article></div>
+    </section><section class="menu-panel" id="menu-pasta" data-menu-panel="pasta" aria-label="Pasta &amp; Rice dishes" hidden>
+      <div class="menu-panel__head"><h2>Pasta &amp; Rice</h2><p>4 plates</p></div>
+      <div class="menu-items"><article class="menu-item">
+        <div class="menu-item__main"><h3>Linguine, clams, chili, white wine</h3><p>Clams steamed open in white wine, garlic, chili, and parsley, finished with a little butter.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$24</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Risotto, courgette flowers, lemon<span class="diet-tag" title="Vegetarian">V</span><span class="diet-tag" title="Gluten-free">GF</span></h3><p>Slow-stirred carnaroli rice with courgette flowers, parmesan, and plenty of lemon zest.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$22</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Cavatelli, sausage, bitter greens</h3><p>Hand-rolled cavatelli with fennel sausage, broccoli rabe, and chili crumb.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$23</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Trofie, pesto, green beans, potato<span class="diet-tag" title="Vegetarian">V</span></h3><p>Ligurian-style pesto with blanched beans and potato, made to order each service.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$20</strong>
+      </article></div>
+    </section><section class="menu-panel" id="menu-grill" data-menu-panel="grill" aria-label="From the Grill dishes" hidden>
+      <div class="menu-panel__head"><h2>From the Grill</h2><p>4 plates</p></div>
+      <div class="menu-items"><article class="menu-item">
+        <div class="menu-item__main"><h3>Whole sea bass, lemon, fennel<span class="diet-tag" title="Gluten-free">GF</span></h3><p>Grilled whole over charcoal with lemon slices and roasted fennel. Served with herb oil.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$31</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Tuna steak, capers, slow tomatoes<span class="diet-tag" title="Gluten-free">GF</span></h3><p>Line-caught tuna seared rare with capers, slow-roast tomatoes, and a rocket salad.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$29</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Chargrilled squid, chili, chickpeas<span class="diet-tag" title="Gluten-free">GF</span></h3><p>Whole squid grilled quickly, with warm chickpeas, chili, and salsa verde.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$25</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Aubergine parmigiana, basil<span class="diet-tag" title="Vegetarian">V</span></h3><p>Layered aubergine, tomato, and mozzarella baked until bubbling, with a green salad.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$19</strong>
+      </article></div>
+    </section><section class="menu-panel" id="menu-dolci" data-menu-panel="dolci" aria-label="Dolci dishes" hidden>
+      <div class="menu-panel__head"><h2>Dolci</h2><p>4 plates</p></div>
+      <div class="menu-items"><article class="menu-item">
+        <div class="menu-item__main"><h3>Lemon tart, mascarpone<span class="diet-tag" title="Vegetarian">V</span></h3><p>Our house tart: thin pastry, sharp Amalfi lemon curd, and a spoon of mascarpone.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$11</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Chocolate and olive oil cake<span class="diet-tag" title="Vegetarian">V</span></h3><p>Dark chocolate cake with a glossy olive oil crumb and vanilla cream.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$10</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Affogato, amaretti<span class="diet-tag" title="Vegetarian">V</span></h3><p>Two scoops of vanilla gelato with hot espresso and a crumbled amaretto biscuit.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$8</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Seasonal fruit, mint, limoncello<span class="diet-tag" title="Vegan">VE</span><span class="diet-tag" title="Gluten-free">GF</span></h3><p>Whatever the market sent us that morning, dressed with mint and a little limoncello.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$9</strong>
+      </article></div>
+    </section><section class="menu-panel" id="menu-drinks" data-menu-panel="drinks" aria-label="Drinks dishes" hidden>
+      <div class="menu-panel__head"><h2>Drinks</h2><p>4 plates</p></div>
+      <div class="menu-items"><article class="menu-item">
+        <div class="menu-item__main"><h3>House spritz, orange, olive<span class="diet-tag" title="Vegan">VE</span></h3><p>Aperitivo spritz with a strip of orange peel and a single fat olive.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$9</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Carafe of house white<span class="diet-tag" title="Vegan">VE</span></h3><p>A crisp, salty white from the coast, poured by the glass or half-litre carafe.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$24</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Negroni sbagliato<span class="diet-tag" title="Vegan">VE</span></h3><p>Campari, sweet vermouth, and prosecco over one big clear cube.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$11</strong>
+      </article><article class="menu-item">
+        <div class="menu-item__main"><h3>Sparkling lemonade, rosemary<span class="diet-tag" title="Vegan">VE</span><span class="diet-tag" title="Gluten-free">GF</span></h3><p>Pressed lemons, soda, and a rosemary syrup made in the kitchen.</p></div>
+        <span class="menu-dots" aria-hidden="true"></span>
+        <strong class="menu-price">$6</strong>
+      </article></div>
+    </section>
+    <div class="menu-notes">
+      <div><h2>Dietary key</h2><ul class="diet-key"><li><span class="diet-tag">V</span> Vegetarian</li><li><span class="diet-tag">VE</span> Vegan</li><li><span class="diet-tag">GF</span> Gluten-free</li></ul><p>Please tell us about allergies when you book or order. Our kitchen handles nuts, gluten, shellfish, and dairy, so we cannot promise a zero-trace environment.</p></div>
+      <div><h2>Today's chalkboard</h2><ul class="chalk-list"><li><span>Whole sea bass, charcoal grilled</span><strong>$31</strong></li><li><span>Chargrilled squid, chili, chickpeas</span><strong>$25</strong></li><li><span>Clams, white wine, parsley</span><strong>$24</strong></li></ul><p>Updated at eight each morning after the harbour walk.</p></div>
+    </div>
+  </section>
+  <section class="od-cta" aria-labelledby="menu-cta-title"><div><p class="kicker kicker--lemon">Hungry?</p><h2 id="menu-cta-title">Pull up a chair.</h2><p>Walk-ins are welcome at the bar and on the terrace. Tables in the dining room are best booked ahead.</p></div><a class="btn btn--lemon" href="pages/reservations.html">Book a table</a></section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Onda</p>
+      <p class="footer-note">A seaside kitchen and aperitivo bar on the old harbour road. Short menu, whole fish, long lunches, and a terrace that catches the evening sun.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/menu.html">Menu</a><a href="pages/reservations.html">Reservations</a><a href="pages/story.html">The Story</a><a href="pages/journal.html">Journal</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Onda Seaside Kitchen</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

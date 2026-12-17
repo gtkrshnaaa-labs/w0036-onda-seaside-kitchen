@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservations | Onda</title>
+    <meta name="description" content="Book a table at Onda Seaside Kitchen with date, time, party size, seating area, and saved confirmation." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#0f4c6b" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-reservations" data-page="reservations">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">OD</span>
+    <span class="brand-text"><span class="brand-name">Onda</span><span class="brand-sub">Seaside kitchen and aperitivo bar</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/menu.html">Menu</a><a class="nav-link is-active" href="pages/reservations.html" aria-current="page">Reservations</a><a class="nav-link" href="pages/story.html">The Story</a><a class="nav-link" href="pages/journal.html">Journal</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/reservations.html">Book a table</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="kicker">Reservations / Tables open 30 days ahead</p>
+    <h1>Save yourself a <em>seat.</em></h1>
+    <p>Tables are held for fifteen minutes. Tell us where you would like to sit and we will do our best; the terrace goes first on a bright evening.</p>
+  </header>
+  <section class="reserve-layout" aria-label="Table reservation">
+    <form class="reserve-form" id="reserve-form" novalidate>
+      <fieldset class="res-block">
+        <legend><span>01</span> When are you coming?</legend>
+        <div class="res-two"><div class="res-field"><label for="res-date">Date</label><div class="select-wrap"><select id="res-date" name="date"><option value="Wed 16 Dec">Wed 16 Dec</option><option value="Thu 17 Dec" selected>Thu 17 Dec</option><option value="Fri 18 Dec">Fri 18 Dec</option><option value="Sat 19 Dec">Sat 19 Dec</option><option value="Sun 20 Dec">Sun 20 Dec</option><option value="Wed 23 Dec">Wed 23 Dec</option><option value="Thu 24 Dec">Thu 24 Dec</option></select></div></div>
+        <div class="res-field"><label for="res-occasion">Occasion</label><div class="select-wrap"><select id="res-occasion" name="occasion"><option value="No occasion">No occasion</option><option value="Birthday">Birthday</option><option value="Anniversary">Anniversary</option><option value="Business lunch">Business lunch</option><option value="Just because">Just because</option></select></div></div></div>
+        <fieldset class="res-times"><legend>Time</legend><div class="time-options"><label class="time-option"><input type="radio" name="time" value="12:00" /><span>12:00</span></label><label class="time-option"><input type="radio" name="time" value="13:30" checked /><span>13:30</span></label><label class="time-option"><input type="radio" name="time" value="18:00" /><span>18:00</span></label><label class="time-option"><input type="radio" name="time" value="19:30" /><span>19:30</span></label><label class="time-option"><input type="radio" name="time" value="21:00" /><span>21:00</span></label></div></fieldset>
+      </fieldset>
+      <div class="res-block res-party"><span class="res-label" id="party-label"><span>02</span> How many of you?</span><div class="stepper" role="group" aria-labelledby="party-label"><button type="button" class="step-btn" data-party-dec aria-label="Fewer guests">-</button><output id="party-count" aria-live="polite">2</output><button type="button" class="step-btn" data-party-inc aria-label="More guests">+</button></div></div>
+      <fieldset class="res-block">
+        <legend><span>03</span> Where would you like to sit?</legend>
+        <div class="seating-options"><label class="seating-option"><input type="radio" name="seating" value="Dining room" checked /><span><strong>Dining room</strong><em>Inside, marble tables and harbour view</em></span></label><label class="seating-option"><input type="radio" name="seating" value="Terrace" /><span><strong>Terrace</strong><em>Outside, heaters and sunset light</em></span></label><label class="seating-option"><input type="radio" name="seating" value="Counter" /><span><strong>Counter</strong><em>Front-row seats by the kitchen pass</em></span></label></div>
+      </fieldset>
+      <fieldset class="res-block">
+        <legend><span>04</span> Who should we hold the table for?</legend>
+        <div class="res-two"><div class="res-field"><label for="res-name">Full name</label><input id="res-name" name="name" type="text" autocomplete="name" required /></div><div class="res-field"><label for="res-email">Email</label><input id="res-email" name="email" type="email" autocomplete="email" required /></div></div>
+        <div class="res-field"><label for="res-notes">Notes for the kitchen <span>optional</span></label><textarea id="res-notes" name="notes" rows="2" placeholder="Allergies, high chair, dog on the terrace..."></textarea></div>
+      </fieldset>
+    </form>
+    <aside class="reserve-summary" aria-label="Reservation summary">
+      <p class="kicker">Your table</p>
+      <h2 id="res-summary-party">Table for 2</h2>
+      <dl class="res-summary-list">
+        <div><dt>When</dt><dd id="res-summary-when">Thu 17 Dec / 13:30</dd></div>
+        <div><dt>Seating</dt><dd id="res-summary-seat">Dining room</dd></div>
+        <div><dt>Occasion</dt><dd id="res-summary-occasion">No occasion</dd></div>
+      </dl>
+      <p class="res-hint" id="res-hint">Perfect for a long lunch. The kitchen sends out bread while you decide.</p>
+      <button type="submit" form="reserve-form" class="btn btn--lemon btn--full">Hold my table</button>
+      <p class="form-status" id="res-status" role="status" aria-live="polite">No card needed. We hold tables for fifteen minutes.</p>
+    </aside>
+  </section>
+  <section class="res-result" id="res-result" hidden aria-labelledby="res-result-title"></section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Onda</p>
+      <p class="footer-note">A seaside kitchen and aperitivo bar on the old harbour road. Short menu, whole fish, long lunches, and a terrace that catches the evening sun.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/menu.html">Menu</a><a href="pages/reservations.html">Reservations</a><a href="pages/story.html">The Story</a><a href="pages/journal.html">Journal</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Onda Seaside Kitchen</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

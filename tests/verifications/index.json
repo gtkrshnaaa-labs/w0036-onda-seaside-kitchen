@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Onda Seaside Kitchen",
-  "updated_at": "2026-12-17T07:41:35.849681Z",
+  "updated_at": "2026-12-17T11:42:24.515442Z",
   "packages": [
     {
       "id": "task-002-onda-seaside-kitchen",
       "path": "tasks/task-002-onda-seaside-kitchen",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "a438346c2dbbb094707d567238657b9f73cd616baf1bb2de3bc4994fa2672783"
+      "seal": "b8d1b501d2c1cd823ca7bcdd06644bd51588f393c7fedff4a1e4b1f897ec66db"
     }
   ]
 }

@@ -31,16 +31,16 @@
     "title": "Onda Seaside Kitchen complete site from PRD",
     "summary": "Design stock seaside restaurant site with a tabbed menu, live table reservation planner, kitchen story, and journal notes.",
     "status": "verified",
-    "revision": 2,
+    "revision": 3,
     "created_at": "2026-12-17T07:41:34.650299Z",
-    "sealed_at": "2026-12-17T11:42:22.912029Z"
+    "sealed_at": "2026-12-17T12:10:07.391053Z"
   },
   "project": {
     "name": "Onda Seaside Kitchen",
     "path": "w0036-onda-seaside-kitchen",
     "branch": "devv",
-    "commit": "fe1b5a1385fe30ee7ce964afa4c6dab4398323f0",
-    "task_file": "tasks/003-professional-design-audit.md"
+    "commit": "eac1e4c99131cb3aa9ebd5a1d2644875fb1667f8",
+    "task_file": "tasks/004-align-content-margins.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9192fde81f05edb0485343e0c5f71b22e3ff4f535031d9761c3817d9c234c084",
-      "bytes": 286974
+      "sha256": "dd7a8f9de401fa657a0e3de193d9c931c0114856cebb898b2b1d94cc3e24de54",
+      "bytes": 287018
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e6f074e3aef13a4da8549b3a0978b6e77135bf0185274d11fab0acf461a67c74",
-      "bytes": 222953
+      "sha256": "4d6f7679da3592065df5dac1bda78595da25d5f836e7e0f0ceb6934aca1871f4",
+      "bytes": 214699
     },
     {
       "id": "menu-desktop",
       "file": "03-menu-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-menu-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-menu-desktop.jpg",
       "state": "desktop",
       "page": "/pages/menu.html",
       "feature": "menu tabs",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f2b2239578372119d2f9012ae03b6042a9ed0b49d9c3c70e276bebbfa21ef9e3",
-      "bytes": 153414
+      "sha256": "07f6763b8f48ae0bd543845f832143e36557209efbd7801ae6bd0368887c4b60",
+      "bytes": 153481
     },
     {
       "id": "menu-pasta-tab",
       "file": "04-menu-pasta-tab.jpg",
-      "relativePath": "screenshots/run-002/04-menu-pasta-tab.jpg",
+      "relativePath": "screenshots/run-003/04-menu-pasta-tab.jpg",
       "state": "pasta tab",
       "page": "/pages/menu.html",
       "feature": "menu tab switch",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1af30249de1ff0802b676883c55a4a0b8edd5d26e91dfdaa236c8f7cff204f0a",
-      "bytes": 155550
+      "sha256": "e152b2c61b7493b954e799a7f799e577a1f11f753885277f8f3a7f905c3ce412",
+      "bytes": 155615
     },
     {
       "id": "reservations-desktop",
       "file": "05-reservations-desktop.jpg",
-      "relativePath": "screenshots/run-002/05-reservations-desktop.jpg",
+      "relativePath": "screenshots/run-003/05-reservations-desktop.jpg",
       "state": "desktop",
       "page": "/pages/reservations.html",
       "feature": "reservation form",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6d397a0b109a0c1140fe81137429d596d94882da6ff0b9f27b1dbde71c717e51",
-      "bytes": 119315
+      "sha256": "262439e7793ab4044a548146f57c229d44a8032ab2ddda538245222e4e40eb82",
+      "bytes": 119358
     },
     {
       "id": "reservations-configured",
       "file": "06-reservations-configured.jpg",
-      "relativePath": "screenshots/run-002/06-reservations-configured.jpg",
+      "relativePath": "screenshots/run-003/06-reservations-configured.jpg",
       "state": "reservation configured",
       "page": "/pages/reservations.html",
       "feature": "reservation summary",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f08beebff00635ca6b24ce36ce095edfcf4cc85a193d9210bf2ab195eb13efc2",
-      "bytes": 119271
+      "sha256": "bbeba9282f86e41011466137eb11a440bea5c670faeb1434b1bf28eeb8f465c7",
+      "bytes": 119336
     },
     {
       "id": "reservations-confirmed",
       "file": "07-reservations-confirmed.jpg",
-      "relativePath": "screenshots/run-002/07-reservations-confirmed.jpg",
+      "relativePath": "screenshots/run-003/07-reservations-confirmed.jpg",
       "state": "table held",
       "page": "/pages/reservations.html",
       "feature": "reservation confirmation",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8891f4f087036239eecd8f04701b0a1a12e871f98e5c913e67627197e8d28cff",
-      "bytes": 147614
+      "sha256": "e875889fa9336c8c2e8bef3829b1849bf8841d82a3f23ffce512b6d7ad61b3c8",
+      "bytes": 147665
     },
     {
       "id": "story-desktop",
       "file": "08-story-desktop.jpg",
-      "relativePath": "screenshots/run-002/08-story-desktop.jpg",
+      "relativePath": "screenshots/run-003/08-story-desktop.jpg",
       "state": "desktop",
       "page": "/pages/story.html",
       "feature": "story",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "887321b225366457de83289207d4a04a919ce5730eaf4abb048f7c0b51e370b2",
-      "bytes": 222422
+      "sha256": "a2a814ed0468116f8750a915d157391f79f65ee12c17398ddd6b43967378dc55",
+      "bytes": 222470
     },
     {
       "id": "journal-desktop",
       "file": "09-journal-desktop.jpg",
-      "relativePath": "screenshots/run-002/09-journal-desktop.jpg",
+      "relativePath": "screenshots/run-003/09-journal-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "66f595e250a9e99168f303672f8fd21fac8e6db07082f50ee4b4978f63a40904",
-      "bytes": 130169
+      "sha256": "de2888511dbecc9da7485f30d409507808f3ca0a30b1b9098bb6c4d4f784c5ed",
+      "bytes": 130250
     },
     {
       "id": "article-desktop",
       "file": "10-article-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-article-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-the-catch-changes-before-the-menu.html",
       "feature": "journal article",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e6848e74844697a13ca912a3c9b31bccae75c9d286b0901c50c5e9bee84f0fab",
-      "bytes": 145112
+      "sha256": "2363e955dc97e005c693e62ab902febcffb4701e0c772071eba57f7c34ca539c",
+      "bytes": 147378
     },
     {
       "id": "menu-mobile",
       "file": "11-menu-mobile.jpg",
-      "relativePath": "screenshots/run-002/11-menu-mobile.jpg",
+      "relativePath": "screenshots/run-003/11-menu-mobile.jpg",
       "state": "mobile",
       "page": "/pages/menu.html",
       "feature": "menu mobile",
@@ -294,20 +294,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ac2a9900c0f43a0b0001305c016e7a86125a1dd31e29e91cdd48f59f91b58e00",
-      "bytes": 113521
+      "sha256": "0d320134460560808fd64401d05da30d6a636e38c8af53cb5a6d30caac1ddcfe",
+      "bytes": 113905
     }
   ],
   "latest": {
-    "runId": "run-002",
-    "revision": 2,
+    "runId": "run-003",
+    "revision": 3,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T11:42:22.912029Z",
-    "markdownSha256": "48a15b88b64592f1779f853ad8226ece25710cde750feba58d864824e7ad19e1",
-    "pdfSha256": "91fc843b5fe4938b2410c72fc4ee2fba4c8001fe1484fc1ce0e49783b7899fe9",
-    "seal": "b8d1b501d2c1cd823ca7bcdd06644bd51588f393c7fedff4a1e4b1f897ec66db"
+    "runAt": "2026-12-17T12:10:07.391053Z",
+    "markdownSha256": "63da5828a38a505d18988330f494f35e93630e0a3267a5dee172df98ef8d5c9d",
+    "pdfSha256": "3c6e7ea0c38b9988c0f4bbb68059fb8057461391d09e18ebfdbb20513eb46daa",
+    "seal": "c69c4b8411d35613701a7a4dc563eb62fa784b21949da76b8ee083cad123f9b8"
   },
   "summary": {
     "total": 11,
@@ -334,11 +334,19 @@
       "runId": "run-002",
       "date": "2026-12-17T11:42:22.912029Z",
       "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 11 reviewed screenshots."
+    },
+    {
+      "revision": 3,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-003",
+      "date": "2026-12-17T12:10:07.391053Z",
+      "summary": "Revision 3 aligns the header, footer, bands, and section content to one shared horizontal grid and recaptures 11 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "b8d1b501d2c1cd823ca7bcdd06644bd51588f393c7fedff4a1e4b1f897ec66db",
+    "digest": "c69c4b8411d35613701a7a4dc563eb62fa784b21949da76b8ee083cad123f9b8",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 2
-- Generated: 2026-12-17T11:42:22.912029Z
+- Revision: 3
+- Generated: 2026-12-17T12:10:07.391053Z
 - Project: Onda Seaside Kitchen
 - Target: http://127.0.0.1:4345/
-- Git commit: `fe1b5a1385fe30ee7ce964afa4c6dab4398323f0`
+- Git commit: `eac1e4c99131cb3aa9ebd5a1d2644875fb1667f8`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -60,23 +60,23 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
-| menu-desktop | `/pages/menu.html` | menu tabs | yes | passed | 100/100 | PASS | PASS | [menu-desktop](screenshots/run-002/03-menu-desktop.jpg) |
-| menu-pasta-tab | `/pages/menu.html` | menu tab switch | yes | passed | 100/100 | PASS | PASS | [menu-pasta-tab](screenshots/run-002/04-menu-pasta-tab.jpg) |
-| reservations-desktop | `/pages/reservations.html` | reservation form | yes | passed | 100/100 | PASS | PASS | [reservations-desktop](screenshots/run-002/05-reservations-desktop.jpg) |
-| reservations-configured | `/pages/reservations.html` | reservation summary | yes | passed | 100/100 | PASS | PASS | [reservations-configured](screenshots/run-002/06-reservations-configured.jpg) |
-| reservations-confirmed | `/pages/reservations.html` | reservation confirmation | yes | passed | 100/100 | PASS | PASS | [reservations-confirmed](screenshots/run-002/07-reservations-confirmed.jpg) |
-| story-desktop | `/pages/story.html` | story | yes | passed | 100/100 | PASS | PASS | [story-desktop](screenshots/run-002/08-story-desktop.jpg) |
-| journal-desktop | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-desktop](screenshots/run-002/09-journal-desktop.jpg) |
-| article-desktop | `/pages/journal/why-the-catch-changes-before-the-menu.html` | journal article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-002/10-article-desktop.jpg) |
-| menu-mobile | `/pages/menu.html` | menu mobile | yes | passed | 100/100 | PASS | PASS | [menu-mobile](screenshots/run-002/11-menu-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-003/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-003/02-home-mobile.jpg) |
+| menu-desktop | `/pages/menu.html` | menu tabs | yes | passed | 100/100 | PASS | PASS | [menu-desktop](screenshots/run-003/03-menu-desktop.jpg) |
+| menu-pasta-tab | `/pages/menu.html` | menu tab switch | yes | passed | 100/100 | PASS | PASS | [menu-pasta-tab](screenshots/run-003/04-menu-pasta-tab.jpg) |
+| reservations-desktop | `/pages/reservations.html` | reservation form | yes | passed | 100/100 | PASS | PASS | [reservations-desktop](screenshots/run-003/05-reservations-desktop.jpg) |
+| reservations-configured | `/pages/reservations.html` | reservation summary | yes | passed | 100/100 | PASS | PASS | [reservations-configured](screenshots/run-003/06-reservations-configured.jpg) |
+| reservations-confirmed | `/pages/reservations.html` | reservation confirmation | yes | passed | 100/100 | PASS | PASS | [reservations-confirmed](screenshots/run-003/07-reservations-confirmed.jpg) |
+| story-desktop | `/pages/story.html` | story | yes | passed | 100/100 | PASS | PASS | [story-desktop](screenshots/run-003/08-story-desktop.jpg) |
+| journal-desktop | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-desktop](screenshots/run-003/09-journal-desktop.jpg) |
+| article-desktop | `/pages/journal/why-the-catch-changes-before-the-menu.html` | journal article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-003/10-article-desktop.jpg) |
+| menu-mobile | `/pages/menu.html` | menu mobile | yes | passed | 100/100 | PASS | PASS | [menu-mobile](screenshots/run-003/11-menu-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-002/01-home-desktop.jpg)
+![home-desktop](screenshots/run-003/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -88,13 +88,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/01-home-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-002/02-home-mobile.jpg)
+![home-mobile](screenshots/run-003/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -106,13 +106,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/02-home-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### menu-desktop
 
-![menu-desktop](screenshots/run-002/03-menu-desktop.jpg)
+![menu-desktop](screenshots/run-003/03-menu-desktop.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: menu tabs
@@ -124,13 +124,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/03-menu-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/03-menu-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### menu-pasta-tab
 
-![menu-pasta-tab](screenshots/run-002/04-menu-pasta-tab.jpg)
+![menu-pasta-tab](screenshots/run-003/04-menu-pasta-tab.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: menu tab switch
@@ -142,13 +142,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/04-menu-pasta-tab.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/04-menu-pasta-tab.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### reservations-desktop
 
-![reservations-desktop](screenshots/run-002/05-reservations-desktop.jpg)
+![reservations-desktop](screenshots/run-003/05-reservations-desktop.jpg)
 
 - Page: `/pages/reservations.html`
 - Feature: reservation form
@@ -160,13 +160,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/05-reservations-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/05-reservations-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### reservations-configured
 
-![reservations-configured](screenshots/run-002/06-reservations-configured.jpg)
+![reservations-configured](screenshots/run-003/06-reservations-configured.jpg)
 
 - Page: `/pages/reservations.html`
 - Feature: reservation summary
@@ -178,13 +178,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/06-reservations-configured.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/06-reservations-configured.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### reservations-confirmed
 
-![reservations-confirmed](screenshots/run-002/07-reservations-confirmed.jpg)
+![reservations-confirmed](screenshots/run-003/07-reservations-confirmed.jpg)
 
 - Page: `/pages/reservations.html`
 - Feature: reservation confirmation
@@ -196,13 +196,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/07-reservations-confirmed.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/07-reservations-confirmed.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### story-desktop
 
-![story-desktop](screenshots/run-002/08-story-desktop.jpg)
+![story-desktop](screenshots/run-003/08-story-desktop.jpg)
 
 - Page: `/pages/story.html`
 - Feature: story
@@ -214,13 +214,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/08-story-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/08-story-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### journal-desktop
 
-![journal-desktop](screenshots/run-002/09-journal-desktop.jpg)
+![journal-desktop](screenshots/run-003/09-journal-desktop.jpg)
 
 - Page: `/pages/journal.html`
 - Feature: journal index
@@ -232,13 +232,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/09-journal-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/09-journal-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### article-desktop
 
-![article-desktop](screenshots/run-002/10-article-desktop.jpg)
+![article-desktop](screenshots/run-003/10-article-desktop.jpg)
 
 - Page: `/pages/journal/why-the-catch-changes-before-the-menu.html`
 - Feature: journal article
@@ -250,13 +250,13 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/10-article-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/10-article-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### menu-mobile
 
-![menu-mobile](screenshots/run-002/11-menu-mobile.jpg)
+![menu-mobile](screenshots/run-003/11-menu-mobile.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: menu mobile
@@ -268,8 +268,8 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/11-menu-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/11-menu-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 
@@ -278,7 +278,8 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 - Revision 1 passed the initial implementation audit at 100/100.
 - Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
 - The audit findings and revised art direction are documented in `docs/design-audit.md`.
-- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
+- Revision 3 aligns the header, footer, full-bleed bands, and all section content containers to one shared horizontal content grid at desktop and mobile widths, verified across home and inner pages at 1440px and 390px.
+- Automated Playwright and axe checks pass with zero violations; all revision 3 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -294,7 +295,8 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 ## Existing Evidence Audit
 
 - Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
-- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
+- Revision 2 was verified at 100/100 under `screenshots/run-002` and is preserved.
+- Revision 3 seals fresh evidence under `screenshots/run-003` at 100/100.
 
 ## Revision History
 
@@ -302,6 +304,7 @@ Complete Sunny seaside kitchen with a tabbed menu, table reservations, kitchen s
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 11 | 2026-12-17T07:41:34.650299Z |
 | 2 | verified | 100/100 | run-002 | 11 | 2026-12-17T11:42:22.912029Z |
+| 3 | verified | 100/100 | run-003 | 11 | 2026-12-17T12:10:07.391053Z |
 
 ## Verification Seal
 

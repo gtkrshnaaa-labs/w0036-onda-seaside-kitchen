@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Sun-bleached Mediterranean poster with cream paper, sea blue, tomato ink, lemon yellow, checker strips, and Bricolage Grotesque display type. A bright, playful seaside poster: chunky Bricolage headlines, checker-tape borders, tilted sticker cards with offset shadows, tabbed menu sheets, and generous cream space against sea-blue and lemon bands. All visual styling lives in a single bespoke `src/styles/site.css`.
+Mediterranean dining editorial with warm ivory, deep sea, muted terracotta, Playfair Display, and DM Sans. A photography-first coastal restaurant identity with framed hero imagery, underline menu tabs, hairline forms, soft-radius cards, and understated 6px controls. Restrained serif typography and generous spacing replace the checker-tape poster and offset shadows.
 
 ## Features
 

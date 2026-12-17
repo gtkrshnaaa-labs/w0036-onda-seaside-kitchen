@@ -5,7 +5,7 @@
 - Concept: Sunny seaside kitchen with a tabbed menu, table reservations, kitchen story, and journal
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Sun-bleached Mediterranean poster with cream paper, sea blue, tomato ink, lemon yellow, checker strips, and Bricolage Grotesque display type
+- Design direction: Mediterranean dining editorial with warm ivory, deep sea, muted terracotta, Playfair Display, and DM Sans
 
 ## 1. Product Summary
 Onda Seaside Kitchen is a design stock restaurant site. It presents a five-category tabbed menu, a table reservation form with live summary, validation, and saved confirmation, the kitchen story, and three journal notes.
@@ -24,7 +24,7 @@ Onda Seaside Kitchen is a design stock restaurant site. It presents a five-categ
 Harbour visitors, local lunch crowds, couples for dinner, and small groups looking for a relaxed seaside table.
 
 ## 5. Brand and Visual Direction
-A bright, playful seaside poster: chunky Bricolage headlines, checker-tape borders, tilted sticker cards with offset shadows, tabbed menu sheets, and generous cream space against sea-blue and lemon bands. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A photography-first coastal restaurant identity with framed hero imagery, underline menu tabs, hairline forms, soft-radius cards, and understated 6px controls. Restrained serif typography and generous spacing replace the checker-tape poster and offset shadows. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |

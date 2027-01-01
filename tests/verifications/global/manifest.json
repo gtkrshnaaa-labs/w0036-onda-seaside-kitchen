@@ -1,26 +1,36 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T12:10:08.946757Z",
-  "project": "Onda Seaside Kitchen",
-  "packages": [
+  "project": "w0036-onda-seaside-kitchen",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T11:31:12.807Z",
+  "screenshots": [
     {
-      "id": "task-002-onda-seaside-kitchen",
-      "path": "tasks/task-002-onda-seaside-kitchen",
-      "revision": 3,
-      "score": 100,
-      "evidence": "11/11",
-      "seal": "c69c4b8411d35613701a7a4dc563eb62fa784b21949da76b8ee083cad123f9b8"
+      "id": "01",
+      "file": "screenshots/w0036-onda-seaside-kitchen/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 87941,
+      "sha256": "34f69cd1e9f058f64e543f79808bee9ab3ed98d47756360c7e5e52bc32c8b490"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0036-onda-seaside-kitchen/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 393410,
+      "sha256": "bd348ef0e0603813cd4afee80d26ef36ed4a7e4b687192812684b979216205c4"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0036-onda-seaside-kitchen/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 48019,
+      "sha256": "ef148a5a9bbdd17733d34bffbc50f9cf830d02d0f05464773191c9afa8477b0d"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0036-onda-seaside-kitchen/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 346835,
+      "sha256": "f5661703ded4b3e6974cffae4cf692d465c3fa657f36ca51e030879674eeb265"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 11,
-    "tests_passed": 10,
-    "tests_total": 10,
-    "accessibility_violations": 0
-  },
-  "seal": "b02d536981d78ebe787639341c41aa1a69fc76605a4cd85eecbb8204b2376438"
+  "browserErrors": []
 }

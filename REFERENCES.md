@@ -16,3 +16,9 @@ All coastal dining and seafood imagery in `w0036-onda-seaside-kitchen` uses real
 ## Rejected Candidates
 
 - `on6_past.jpg`: Rejected after visual inspection due to prominent branded sparkling water bottle (San Pellegrino) and harsh flash glare.
+
+## Unique Slot Replacements
+
+| Local File | Source URL | License |
+| --- | --- | --- |
+| `assets/images/visuals/onda-bread.jpg` | `https://images.unsplash.com/photo-1590301157172-7ba48dd1c2b2` | Unsplash License |

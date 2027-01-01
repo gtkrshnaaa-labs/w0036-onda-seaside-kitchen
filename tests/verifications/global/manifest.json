@@ -1,21 +1,21 @@
 {
   "project": "w0036-onda-seaside-kitchen",
   "designSystem": "default-monochrome-light",
-  "generatedAt": "2027-01-01T11:31:12.807Z",
+  "generatedAt": "2027-01-01T12:30:27.880Z",
   "screenshots": [
     {
       "id": "01",
       "file": "screenshots/w0036-onda-seaside-kitchen/01-home-hero-desktop.jpg",
       "label": "Home Hero (Desktop 1440x900)",
-      "bytes": 87941,
-      "sha256": "34f69cd1e9f058f64e543f79808bee9ab3ed98d47756360c7e5e52bc32c8b490"
+      "bytes": 88016,
+      "sha256": "c52adb219fc16bf9a0f17f25f8a7c368b88342344f951ab8d9608b0e91d11995"
     },
     {
       "id": "02",
       "file": "screenshots/w0036-onda-seaside-kitchen/02-home-full-desktop.jpg",
       "label": "Home Full Page (Desktop)",
-      "bytes": 393410,
-      "sha256": "bd348ef0e0603813cd4afee80d26ef36ed4a7e4b687192812684b979216205c4"
+      "bytes": 393444,
+      "sha256": "6bf6f719583ed7600ff4504306764edd29f1081a9d360bfe715f4cf88f26264c"
     },
     {
       "id": "03",
